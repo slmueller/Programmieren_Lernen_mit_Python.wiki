@@ -64,10 +64,10 @@ Trotz dieser Abkürzung ist es auf Dauer mühsam nur mit der Konsole zu arbeiten
 
 Dies können wir im oberen Feld machen:
 Tippe `print(“Hello, world”)` in die Datei klicke auf **“Run”**. Wieder wird `“Hello, world”` in der Konsole angezeigt.
- 
+**BILD 6**![](C:\Users\Susanne\Documents\GeekGirlsCarrots\Informatiktage_June2018\PythonKurs\Kurs_Teil1_Bild6.jpg)
 
 Klicke auf **“Save”** um die Datei zu speichern. Sie ist nun im Dashboard sichtbar unter **“Files”**. Damit kannst Du Deine Arbeit jederzeit unterbrechen, das Programm schliessen, und den Code später wieder öffnen. 
- 
+**BILTD 7** 
 
 
 
