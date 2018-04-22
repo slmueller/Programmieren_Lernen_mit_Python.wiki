@@ -1,6 +1,8 @@
 Mit dem was Du im Kurs gelernt hast kannst Du weitere kleine Projekte verwirklichen.
 
 Wir haben hier 3 Ideen zusammengestellt. Für alle gibt es fertigen Beispiel-Code. Du kannst entweder versuchen die Aufgabe selber zu programmieren, oder versuchen den Code zu verstehen. Viel Spass!
+<br><br>
+
 
 ### Zusatzwissen: Bibliotheken einbinden
 Mittels `import` kannst Du Bilbiotheken in Deinem Code nutzen. Eine Bibliothek enthält Python-Code den jemand anderes programmiert hat und für alle verfügbar gemacht hat. Mehr darüber hier.
