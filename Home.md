@@ -7,7 +7,8 @@ Alles was Du brauchst ist **Dein eigener Laptop** mit Wireless-Karte.
   
 <br>
 <br>
-## Vorbereitung zum Kurs:  
+
+## Vorbereitung vor dem Kurs:  
 
 **Eröffne einen [PythonAnywhere](https://www.pythonanywhere.com/) Konto vor dem Kurs.** 
 
