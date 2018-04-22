@@ -20,7 +20,7 @@ Wenn Du möchtest kannst Du das Programm so abändern, dass es den User fragt wi
 
 Source: [usingpython.com](usingpython.com)
 
-Beispielcode: http://usingpython.com/dl/isItDark.py 
+[Link zum Beispielcode](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Projekt2_IstEsDraussenDunkel.py)
 
 #Variable enthält die jetztige Zeit
 zeit_jetzt = time.localtime()
