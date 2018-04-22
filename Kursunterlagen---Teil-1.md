@@ -1,23 +1,22 @@
 ## 1. Logge Dich ein:
 a) Auf www.pythonanywhere.com cklicke auf “Log In”. Gib Deinen Username und Passwort ein.<br>
-Dein Screen sieht etwa so aus:
-<br>
+Dein Screen sieht etwa so aus: <br><br>
 ![Kurs_Teil1_Bild1](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild1.png)
-<br>
+<br><br>
 
 b) Klicke auf “Files”
 <br>
 ![Kurs_Teil1_Bild2](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild2.png)
-<br>
+<br><br>
 
 c) Gib “ErsteSchritte.py” als Dateinamen ein und klicke auf “New File”.  <br>
 ![Kurs_Teil1_Bild3](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild3.png)
-<br>
+<br><br>
 
 Das erstellt eine neue Datei. Du kannst nun Befehle in die Datei eingeben und diese speichern (****“Save”****) oder laufen lassen (**“>>> Run”**).
 <br>
 ![Kurs_Teil1_Bild4](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild4.png)
-<br>
+<br><br>
 
 
 d) Öffne eine Konsole indem Du auf “Bash Console here” klickst. 
