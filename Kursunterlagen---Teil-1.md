@@ -103,20 +103,22 @@ x = x + 1   # => 6
 ```
 
 Für Variablennamen gelten folgende Regeln:
-1.	Sie müssen mit einem Buchstaben oder _ beginnen
-2.	Sie enthalten nur Buchstaben, Ziffern oder _
+1. Sie müssen mit einem Buchstaben oder _ beginnen
+1. Sie enthalten nur Buchstaben, Ziffern oder _
 
-Erlaubt:	   dinge3, ich_mag_dich, bAsTa 
-Verboten: 3dinge, ich-mag-dich, $basta!
+Erlaubt:    dinge3, ich_mag_dich, bAsTa 
+Verboten:    3dinge, ich-mag-dich, $basta!
 
 Ausserdem gibt es in Python einige Wörter die eine spezielle Bedeutung haben. Auch diese dürfen als Variablennamen nicht verwendet werden.
 
 Beispiele:
+```python
 and      assert   break    del      if	elif	else	while	import	in 
 is	not	or
+```
 
-Zusatzwissen:
-Bei einfachen Datentypen enthält die Variable direkt den gespeicherten Wert (z.B. x = 5). Bei komplexeren Datentypen ist die Variable nur ein Pointer der auf den Ort in der Memory zeigt wo die Variable gespeichert ist (z.B. Listen, Dictionary). 
+_Zusatzwissen:_
+_Bei einfachen Datentypen enthält die Variable direkt den gespeicherten Wert (z.B. x = 5). Bei komplexeren Datentypen ist die Variable nur ein Pointer der auf den Ort in der Memory zeigt wo die Variable gespeichert ist (z.B. Listen, Dictionary). _
 
 
 
