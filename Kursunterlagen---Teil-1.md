@@ -23,15 +23,16 @@ Das startet eine Konsole mit Python Version 3.6.
 
 ## 2. Der erste Befehl:
 Tippe print(“Hello, world”) in die Konsole hinter dem Prompt (>>>). Drück die Enter-Taste.
-
+```python {.line-numbers}
 >>> print("Hello, world")
 Hello, world
+```
 
-print ist ein Befehl/eine Funktion die den Input in Klammern nimmt und in der Konsole anzeigt.
-Wir haben sie mit “Hello, world” gefüttert, daher wird der Satz in der Konsole angezeigt.
+`print` ist ein Befehl/eine Funktion die den Input in Klammern nimmt und in der Konsole anzeigt.
+Wir haben sie mit `“Hello, world”` gefüttert, daher wird der Satz in der Konsole angezeigt.
 
 Die Konsole funktioniert immer gleich: 
-Man tippt hinter dem Prompt (>>>) etwas ein und das Resultat erscheint darunter. Sobald ein neuer Prompt erscheint kann man einen neuen Befehl eingeben.
+Man tippt hinter dem Prompt (`>>>`) etwas ein und das Resultat erscheint darunter. Sobald ein neuer Prompt erscheint kann man einen neuen Befehl eingeben.
 
 
 ## 3. Python als Taschenrechner:
@@ -56,3 +57,4 @@ Zahlen werden automatisch in Brüche umgewandelt.
 
 
 
+```python {.line-numbers} ```
