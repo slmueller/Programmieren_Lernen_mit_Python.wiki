@@ -5,7 +5,8 @@ Im Kurs führen wir Dich in die Programmiersprache Python ein. Wir erklären die
 
 Alles was Du brauchst ist **Dein eigener Laptop** mit Wireless-Karte.  
   
-
+<br>
+<br>
 ## Vorbereitung zum Kurs:  
 
 **Eröffne einen [PythonAnywhere](https://www.pythonanywhere.com/) Konto vor dem Kurs.** 
