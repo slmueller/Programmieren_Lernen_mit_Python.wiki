@@ -18,7 +18,7 @@ Die Anleitung dazu findest Du in der Datei [Anleitung_PythonAnywhereSetup.pdf](h
 ## Während dem Kurs:
 Das Skript zum Kurs findest Du hier. 
 Den Code für die erste Kurshälfte findest Du im File [PythonCode_Pt1.py](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/PythonCode_Pt1).
-
+<br><br>
 
 ## Nach dem Kurs:
-Unter Weitere Projekte findest Du Vorschläge und Code für zwei weitere Programme die Du mittels dem im Kurs Gelernten erstellen kannst.
+Unter [Weitere Projekte](https://github.com/slmueller/Programmieren_Lernen_mit_Python/wiki/Weitere-Projekte) findest Du Vorschläge und Code für zwei weitere Programme die Du mittels dem im Kurs Gelernten erstellen kannst.
