@@ -64,9 +64,11 @@ Trotz dieser Abkürzung ist es auf Dauer mühsam nur mit der Konsole zu arbeiten
 
 Dies können wir im oberen Feld machen:
 Tippe `print(“Hello, world”)` in die Datei klicke auf **“Run”**. Wieder wird `“Hello, world”` in der Konsole angezeigt.
+<br>
 **BILD 6**
 
 Klicke auf **“Save”** um die Datei zu speichern. Sie ist nun im Dashboard sichtbar unter **“Files”**. Damit kannst Du Deine Arbeit jederzeit unterbrechen, das Programm schliessen, und den Code später wieder öffnen. 
+<br>
 **BILD 7** 
 <br><br>
 
@@ -106,20 +108,81 @@ Für Variablennamen gelten folgende Regeln:
 1. Sie müssen mit einem Buchstaben oder _ beginnen
 1. Sie enthalten nur Buchstaben, Ziffern oder _
 
-Erlaubt:    dinge3, ich_mag_dich, bAsTa 
+Erlaubt:    dinge3, ich_mag_dich, bAsTa <br>
 Verboten:    3dinge, ich-mag-dich, $basta!
 
 Ausserdem gibt es in Python einige Wörter die eine spezielle Bedeutung haben. Auch diese dürfen als Variablennamen nicht verwendet werden.
 
 Beispiele:
 ```python
-and      assert   break    del      if	elif	else	while	import	in 
-is	not	or
+and      assert   break    del      if	elif	else	while	import	in	is	not	or
 ```
 
 _Zusatzwissen:_
 
 _Bei einfachen Datentypen enthält die Variable direkt den gespeicherten Wert (z.B. x = 5). Bei komplexeren Datentypen ist die Variable nur ein Pointer der auf den Ort in der Memory zeigt wo die Variable gespeichert ist (z.B. Listen, Dictionary)._
+<br><br>
+
+## 7. Datentypen
+
+Python hat mehrere built-in Datentypen.
+
+Datentyp	Beispiel	Kommentar
+int
+long	schuhgrösse = 38
+erdbevölkerung = 7000000000	long kann mehr Ziffern enthalten als int
+float	pi = 3.14159	Zahl mit Kommastellen
+string	“Das ist ein String.”	Text
+bool	ich_mag_schokolade = true
+ich_mag_rosenkohl = false	Wahr/falsch
+None	meineGiraffe = None	Nullwert, leere Variable
+
+Man kann verschiedene Datentypen ineinander umwandeln:
+
+```python
+# int in string umwandeln  
+eineZahl = 356              # int  
+einString = str(eineZahl)   # string  
+print(“Tage im Jahr: “ + einString) # ohne Umwandlung in string gäbe es eine Fehlermeldung
+	  
+# string in int umwandeln  
+einString = “200”               # string  
+eineZahl = int(einString)       # int  
+eineZahl = int(“irgendetwas)    # error  
+```
+
+Wir haben bereits einige Operationen mit Zahlen gesehen, z.B. Addition. Hier folgen ein paar Beispiele was man mit strings alles machen kann.
+
+```python
+# Strings:  
+# Probiere das direkt in der Konsole aus  
+name = “Elsa”  
+len(name)   # Länge = 4 Buchstaben  
+name[0] # index, 1. Position = 0, => E  
+name[1] # => l  
+name[1:2]   # Abschnitt Position 1 – 2 => ls  
+	  
+# Zusammensetzen:  
+info = “ die Königin aus Frozen”  
+zusammengesetzt = name + info   # => Elsa die Königin aus Frozen  
+print(zusammengesetzt)  
+	  
+print(name * 3) # Multiplikation vervielfacht den string => ElsaElsaElsa  
+```
+<br><br>
+
+## 8. Input/Output von der Konsole
+
+Manchmal möchte man den User nach einem Wert fragen. Das macht man mit dem Wort input. Durch input kriegt man den Wert den der User in die Konsole eingibt.
+
+1.	userZahl = input('Tippe eine Zahl ein: ')     
+2.	# Der Prompt ist jetzt >>>Tippe eine Zahl ein: .  
+3.	# Sobald der User etwas eintippt wird das als string in userZahl gespeichert  
+4.	  
+5.	# Wir möchten dem User die Zahl hoch zwei zurückgeben:  
+6.	eineZahl = int(userZahl)    # konvertiere den string in eine Zahl  
+7.	eineZahl = eineZahl**2  # hoch zwei  
+8.	print('Deine Zahl hoch zwei ist: ' +  str(eineZahl))    # konvertiere zurück in einen string und zeige das Resultat an  
 
 
 
