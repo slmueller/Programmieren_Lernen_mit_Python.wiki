@@ -1,6 +1,6 @@
 Mit dem was Du im Kurs gelernt hast kannst Du weitere kleine Projekte verwirklichen.
 
-Wir haben hier 3 Ideen zusammengestellt. Für alle gibt es fertigen Beispiel-Code. Du kannst entweder versuchen die Aufgabe selber zu programmieren, oder versuchen den Code zu verstehen. Viel Spass!
+Wir haben hier zwei Ideen zusammengestellt. Für alle gibt es fertigen Beispiel-Code. Du kannst entweder versuchen die Aufgabe selber zu programmieren, oder versuchen den Code zu verstehen. Viel Spass!
 <br><br>
 
 
@@ -14,21 +14,17 @@ Beispiel: <br>
 
 
 ### Projekt 2 – Ist es draussen dunkel?
-Das Programm nimmt die aktuelle Uhrzeit und berechnet ob es draussen gerade dunkel oder hell ist. Der User muss also nicht mal mehr die Vorhänge aufmachen. Ein ähnliches Projekt existiert tatsächlich im [Appstore](https://itunes.apple.com/gb/app/is-it-dark-outside/id336536208?mt=8).
+Erstelle ein Programm das die aktuelle Uhrzeit nimmt und berechnet ob es draussen gerade dunkel oder hell ist. Der User muss also nicht mal mehr die Vorhänge aufmachen. Ein ähnliches Projekt [existiert tatsächlich](https://itunes.apple.com/gb/app/is-it-dark-outside/id336536208?mt=8) im Appstore.
 
 Wenn Du möchtest kannst Du das Programm so abändern, dass es den User fragt wie spät es ist.
 
-Source: [usingpython.com](usingpython.com)
+**Tipp 1:**
+Importiere die Bibliothek time. Die jetztige Uhrzeit kriegst Du durch den Befehl **zeit_jetzt = time.localtime()**. Den Monat und die Stunde kriegst Du durch **zeit_jetzt.tm_mon** und **zeit_jetzt.tm_hour**. 
 
-[Link zum Beispielcode](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Projekt2_IstEsDraussenDunkel.py)
+**Tipp 2:** 
+Speichere die Sonnenuntergangs- und Sonnenaufgangszeiten für jeden Monat in 2 separaten Dictionnaires.
 
-#Variable enthält die jetztige Zeit
-zeit_jetzt = time.localtime()
-
-#Brauche die "dunkel" und "hell" Dictionnaires.
-#Es ist dunkel wenn die Stunde später oder gleich ist wie die Sonnenunterganszeit
-#oder früher als Sonnenaufgangszeit.
-if zeit_jetzt.tm_hour >=dunkel[zeit_jetzt.tm_mon] or zeit_jetzt.tm_hour < hell[zeit_jetzt.tm_mon]:
+[Link zum Beispielcode](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Projekt2_IstEsDraussenDunkel.py), Quelle: [usingpython.com](usingpython.com)
 
 <br><br><br>
 
