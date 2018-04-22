@@ -13,7 +13,7 @@ Alles was Du brauchst ist **Dein eigener Laptop** mit Wireless-Karte.
 **Eröffne einen [PythonAnywhere](https://www.pythonanywhere.com/) Konto.** 
 
 Die Anleitung dazu findest Du in der Datei [Anleitung_PythonAnywhereSetup.pdf](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Anleitung_PythonAnywhereSetup.pdf).
-
+<br><br>
 
 ## Während dem Kurs:
 Das Skript zum Kurs findest Du hier. 
