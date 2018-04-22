@@ -175,16 +175,16 @@ print(name * 3) # Multiplikation vervielfacht den string => ElsaElsaElsa
 
 Manchmal möchte man den User nach einem Wert fragen. Das macht man mit dem Wort input. Durch input kriegt man den Wert den der User in die Konsole eingibt.
 
-1.	userZahl = input('Tippe eine Zahl ein: ')     
-2.	# Der Prompt ist jetzt >>>Tippe eine Zahl ein: .  
-3.	# Sobald der User etwas eintippt wird das als string in userZahl gespeichert  
-4.	  
-5.	# Wir möchten dem User die Zahl hoch zwei zurückgeben:  
-6.	eineZahl = int(userZahl)    # konvertiere den string in eine Zahl  
-7.	eineZahl = eineZahl**2  # hoch zwei  
-8.	print('Deine Zahl hoch zwei ist: ' +  str(eineZahl))    # konvertiere zurück in einen string und zeige das Resultat an  
+```python
+userZahl = input('Tippe eine Zahl ein: ')     
+# Der Prompt ist jetzt >>>Tippe eine Zahl ein: .  
+# Sobald der User etwas eintippt wird das als string in userZahl gespeichert  
+	  
+# Wir möchten dem User die Zahl hoch zwei zurückgeben:  
+eineZahl = int(userZahl)    # konvertiere den string in eine Zahl  
+eineZahl = eineZahl**2  # hoch zwei  
+print('Deine Zahl hoch zwei ist: ' +  str(eineZahl))    # konvertiere zurück in einen string und zeige das Resultat an  
+```
 
 
 
-
-```python {.line-numbers} ```
