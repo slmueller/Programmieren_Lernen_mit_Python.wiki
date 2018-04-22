@@ -185,6 +185,90 @@ eineZahl = int(userZahl)    # konvertiere den string in eine Zahl
 eineZahl = eineZahl**2  # hoch zwei  
 print('Deine Zahl hoch zwei ist: ' +  str(eineZahl))    # konvertiere zurück in einen string und zeige das Resultat an  
 ```
+<br><br>
 
+
+## 9. Listen
+
+Ein weiterer Datentyp sind Listen. Wie der Name schon sagt handelt es sich dabei um eine Liste von Elementen. Unten siehst Du verschiedene Operationen die man mit Listen machen kann.
+
+```python
+# Liste  
+zahlen = [4, 5, 6]                                                 # Liste mit 3 Zahlen  
+namen = [“Andrea”, “Laura”, “Stefan”, “Andrea”]  # Elemente können mehrmals vorkommen  
+# kann unterschiedliche Datentypen enthalten:  
+erinnern = ["Abo bezahlen Juni", 12345, "Passwort1", [101, 853, 250]];  
+print(erinnern)  
+	  
+# Beispiel: Früchtekorb  
+li = [] # leere Liste  
+	  
+# append – ans Ende der Liste anhängen  
+li.append(“Apfel”)  
+li.append(“Trauben”)  
+li.append(“Birne”)  
+li.append(“Banane”)  
+li.append(“Kiwi”)  
+print(li)  
+	  
+# Ein Element auswählen: Index beginnt bei 0  
+# [Apfel, Trauben, Birne]  
+# Probier das direkt in der Konsole aus  
+li[0]                   # => Apfel, print(li[0])  
+li[1]                   # => Trauben  
+li[-1]                  # letztes Element => Birne  
+li[1:2]                 # Abschnitt => [Trauben, Birne]  
+	  
+# Element an einer bestimmten Stelle einfügen  
+li.insert(0, “Ananas”)  # => [Ananas, Apfel, Trauben, Birne]  
+print(li)  
+	  
+# Sachen aus dem Korb nehmen:  
+# pop – Element vom Ende wegnehmen  
+li.pop()                # Kiwi essen => [Ananas, Apfel, Trauben, Birne, Banane]  
+print(li)  
+banana = li.pop()       # Banane für später aufheben => [Ananas, Apfel, Trauben, Birne]  
+del li[0]               # Element an Position 0 wegnehmen => [Apfel, Trauben, Birne]  
+li.remove(“Trauben”)    # das Element löschen wenn es das erste Mal vorkommt  
+print(li)  
+	  
+li.sort()               # liste alphanumerisch sortieren
+# funktioniert nur wenn alle Elemente den gleichen Datentyp haben  
+	  
+li2 = li[:]             # neue Kopie der Liste machen  
+# li2 = li, würde dazu führen, dass beide Variablen zur selben Liste zeigen. D.h. wenn li verändert wird, so ändert auch li2  
+```
+<br><br>
+
+
+## 10. Dictionary
+
+Ein weiterer Datentyp ist der Dictionary. Jeder Eintrag in einem Dictionary besteht aus einem Key und einem Value. Du kannst Dir das wie bei einem richtigen Wörterbuch vorstellen: Der Key ist das Wort das man nachschlägt (z.B. Apfel) und der Value ist der dazugehörige Eintrag (“rundliche Frucht”). 
+
+Unten siehst Du verschiedene Operationen die man mit dem Dictionary machen kann.
+
+```python
+# Dictionary: wie ein Wörterbuch, 1 Wort (Key) – 1 Definition (Value)  
+telefonbuch = {}  
+telefonbuch = {"Andrea": "079 876 54 32", "Laura": "044 765 34 23"} # Keys müssen einzigartig sein  
+telefonbuch["Heinz"] = "079 892 23 09"                           # Element hinzufügen  
+print(telefonbuch)  
+telefonbuch["Heinz"] = ["Meier", "Bahnhofstrasse 9", "Dübendorf"]   # Werte können unterschiedliche Datentypen sein, z.B. eine Liste  
+del telefonbuch["Heinz"]                                            # Eintrag löschen  
+
+# Einträge abrufen  
+# ein Dictionare ist ungeordnet! telefonbuch[1] funktioniert nicht.  
+telNr = telefonbuch["Laura"]            # Einträge werden über ihre Keys abgerufen  
+telefonbuch[“Andrea] = "0448566666"     # Wert ändern  
+telefonbuch[“Elefant”]                  # Error  
+"Elefant" in telefonbuch                # Schauen ob Elefant im Telefonbuch => False  
+telefonbuch.get("Andrea")        
+telefonbuch.get(“Elefant”)              # None --> kein Error!  
+	  
+# Alle Keys / Values auf einmal  
+print(telefonbuch.keys())               # alle Namen  
+print(telefonbuch.values())             # alle Nummern  
+# Einträge in keys und values haben nicht zwingend dieselbe Reihenfolge  
+```
 
 
