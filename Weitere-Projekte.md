@@ -9,7 +9,7 @@ Beispiel: <br>
 `import datetime    #importiere die Bibliothek datetime`<br>
 `import time from sleep    #importiere die Funktion time aus der Bibliothek sleep`
 
-
+<br>
 ### Projekt 2 – Ist es draussen dunkel?
 •	Das Programm nimmt die aktuelle Uhrzeit und berechnet ob es draussen gerade dunkel oder hell ist. Der User muss also nicht mal mehr die Vorhänge aufmachen.
 •	Ein ähnliches Projekt existiert tatsächlich als App im AppStore: https://itunes.apple.com/gb/app/is-it-dark-outside/id336536208?mt=8
