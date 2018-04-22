@@ -64,10 +64,59 @@ Trotz dieser Abkürzung ist es auf Dauer mühsam nur mit der Konsole zu arbeiten
 
 Dies können wir im oberen Feld machen:
 Tippe `print(“Hello, world”)` in die Datei klicke auf **“Run”**. Wieder wird `“Hello, world”` in der Konsole angezeigt.
-**BILD 6**![](C:\Users\Susanne\Documents\GeekGirlsCarrots\Informatiktage_June2018\PythonKurs\Kurs_Teil1_Bild6.jepg)
+**BILD 6**
 
 Klicke auf **“Save”** um die Datei zu speichern. Sie ist nun im Dashboard sichtbar unter **“Files”**. Damit kannst Du Deine Arbeit jederzeit unterbrechen, das Programm schliessen, und den Code später wieder öffnen. 
 **BILD 7** 
+<br><br>
+
+## 5. Kommentare
+
+Wenn man einzelne Befehle nicht ausführen möchte kann man sie auskommentieren. Ausserdem kann man die Kommentare für Erklärungen benutzen.
+
+```python 
+# Dies ist ein Kommentar  
+# print(“Hello world”)      #Der Befehl wird nicht mehr ausgeführt  
+""" 
+Man kann auch mehrere 
+Linien auskommentieren. 
+"""  
+```
+
+## 6. Variablen
+
+Die Resultate von Befehlen kann man in Variablen speichern. Z.B. anstatt jedes Mal 3.1415926 einzutippen können wir den Wert als pi speichern: 
+
+```python
+pi = 3.1415926      # Wert ist als pi gespeichert  
+2 * pi * 5          # Jedes Mal wenn wir den Wert wieder brauchen rufen wir pi auf  
+kreisumfang = 2 * pi * 5    # Wir können das Resultat einer Berechnung ebenfalls als Variable speichern  
+	  
+# Wir können mehrere Variablen kombinieren  
+a = 5  
+b = 3  
+c = a + b  
+	  
+#  Wir können auch den Wert von x verändern:  
+x = 5  
+x = x + 1   # => 6  
+```
+
+Für Variablennamen gelten folgende Regeln:
+1.	Sie müssen mit einem Buchstaben oder _ beginnen
+2.	Sie enthalten nur Buchstaben, Ziffern oder _
+
+Erlaubt:	   dinge3, ich_mag_dich, bAsTa 
+Verboten: 3dinge, ich-mag-dich, $basta!
+
+Ausserdem gibt es in Python einige Wörter die eine spezielle Bedeutung haben. Auch diese dürfen als Variablennamen nicht verwendet werden.
+
+Beispiele:
+and      assert   break    del      if	elif	else	while	import	in 
+is	not	or
+
+Zusatzwissen:
+Bei einfachen Datentypen enthält die Variable direkt den gespeicherten Wert (z.B. x = 5). Bei komplexeren Datentypen ist die Variable nur ein Pointer der auf den Ort in der Memory zeigt wo die Variable gespeichert ist (z.B. Listen, Dictionary). 
 
 
 
