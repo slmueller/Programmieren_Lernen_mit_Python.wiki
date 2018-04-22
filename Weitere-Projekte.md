@@ -5,7 +5,7 @@ Wir haben hier 3 Ideen zusammengestellt. Für alle gibt es fertigen Beispiel-Cod
 ### Zusatzwissen: Bibliotheken einbinden
 Mittels `import` kannst Du Bilbiotheken in Deinem Code nutzen. Eine Bibliothek enthält Python-Code den jemand anderes programmiert hat und für alle verfügbar gemacht hat. Mehr darüber hier.
 <br>
-Beispiel:
+Beispiel: <br>
 `import datetime    #importiere die Bibliothek datetime`
 `import time from sleep    #importiere die Funktion time aus der Bibliothek sleep`
 
