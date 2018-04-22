@@ -53,6 +53,21 @@ Python kann auch rechnen. Tippe die folgenden Berechnungen ein und sieh was pass
 ```
 
 Zahlen werden automatisch in Brüche umgewandelt.
+<br><br>
+
+
+## 4. Befehle in Dateien speichern:
+
+**Tipp: Wenn Du etwas das Du zuvor getippt hast wiederholen möchtest, benutze die aufwärtszeigende Pfeiltaste auf Deiner Tastatur.**
+
+Trotz dieser Abkürzung ist es auf Dauer mühsam nur mit der Konsole zu arbeiten. Jedes Mal wenn Du das Programm schliesst geht alles verloren was Du zuvor eingetippt hast. Es lohnt sich Deinen Code als Python-Datei abzuspeichern. 
+
+Dies können wir im oberen Feld machen:
+Tippe `print(“Hello, world”)` in die Datei klicke auf **“Run”**. Wieder wird `“Hello, world”` in der Konsole angezeigt.
+ 
+
+Klicke auf **“Save”** um die Datei zu speichern. Sie ist nun im Dashboard sichtbar unter **“Files”**. Damit kannst Du Deine Arbeit jederzeit unterbrechen, das Programm schliessen, und den Code später wieder öffnen. 
+ 
 
 
 
