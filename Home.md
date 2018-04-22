@@ -10,7 +10,7 @@ Alles was Du brauchst ist **Dein eigener Laptop** mit Wireless-Karte.
 
 ## Vorbereitung vor dem Kurs:  
 
-**Eröffne einen [PythonAnywhere](https://www.pythonanywhere.com/) Konto vor dem Kurs.** 
+**Eröffne einen [PythonAnywhere](https://www.pythonanywhere.com/) Konto.** 
 
 Die Anleitung dazu findest Du in der Datei Anleitung_PythonAnywhereSetup.pdf.
 
