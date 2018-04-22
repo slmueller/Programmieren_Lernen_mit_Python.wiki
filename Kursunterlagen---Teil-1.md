@@ -1,24 +1,29 @@
 ## 1. Logge Dich ein:
-a) Auf www.pythonanywhere.com cklicke auf “Log In”. Gib Deinen Username und Passwort ein.
+a) Auf www.pythonanywhere.com cklicke auf “Log In”. Gib Deinen Username und Passwort ein.<br>
 Dein Screen sieht etwa so aus:
 <br>
-**BILD 1**
+![Kurs_Teil1_Bild1](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild1.png)
+<br>
 
 b) Klicke auf “Files”
 <br>
-**BILD 2**
-
-c) Gib “ErsteSchritte.py” als Dateinamen ein und klicke auf “New File”.  
-**BILD 3**
-
-Das erstellt eine neue Datei. Du kannst nun Befehle in die Datei eingeben und diese speichern (“Save”) oder laufen lassen (“>>> Run”).
+![Kurs_Teil1_Bild2](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild2.png)
 <br>
-**BILD 4**
+
+c) Gib “ErsteSchritte.py” als Dateinamen ein und klicke auf “New File”.  <br>
+![Kurs_Teil1_Bild3](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild3.png)
+<br>
+
+Das erstellt eine neue Datei. Du kannst nun Befehle in die Datei eingeben und diese speichern (****“Save”****) oder laufen lassen (**“>>> Run”**).
+<br>
+![Kurs_Teil1_Bild4](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild4.png)
+<br>
+
 
 d) Öffne eine Konsole indem Du auf “Bash Console here” klickst. 
 Das startet eine Konsole mit Python Version 3.6.
 <br>
-**BILD 5**
+![Kurs_Teil1_Bild5](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild5.png)
 <br><br>
 
 ## 2. Der erste Befehl:
@@ -65,11 +70,13 @@ Trotz dieser Abkürzung ist es auf Dauer mühsam nur mit der Konsole zu arbeiten
 Dies können wir im oberen Feld machen:
 Tippe `print(“Hello, world”)` in die Datei klicke auf **“Run”**. Wieder wird `“Hello, world”` in der Konsole angezeigt.
 <br>
-**BILD 6**
+![Kurs_Teil1_Bild6](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild6.png)
+<br>
+
 
 Klicke auf **“Save”** um die Datei zu speichern. Sie ist nun im Dashboard sichtbar unter **“Files”**. Damit kannst Du Deine Arbeit jederzeit unterbrechen, das Programm schliessen, und den Code später wieder öffnen. 
 <br>
-**BILD 7** 
+![Kurs_Teil1_Bild7](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Kurs_Teil1_Bild7.png)
 <br><br>
 
 ## 5. Kommentare
