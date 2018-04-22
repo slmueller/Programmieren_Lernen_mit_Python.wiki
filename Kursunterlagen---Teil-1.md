@@ -1,6 +1,7 @@
 ## 1. Logge Dich ein:
 a) Auf www.pythonanywhere.com cklicke auf “Log In”. Gib Deinen Username und Passwort ein.
 Dein Screen sieht etwa so aus:
+
 ![Kurs_Teil1_Bild1](C:\Users\Susanne\Documents\GeekGirlsCarrots\Informatiktage_June2018\PythonKurs\Kurs_Teil1_Bild1.png)
 
 b) Klicke auf “Files”
