@@ -118,7 +118,8 @@ is	not	or
 ```
 
 _Zusatzwissen:_
-_Bei einfachen Datentypen enthält die Variable direkt den gespeicherten Wert (z.B. x = 5). Bei komplexeren Datentypen ist die Variable nur ein Pointer der auf den Ort in der Memory zeigt wo die Variable gespeichert ist (z.B. Listen, Dictionary). _
+
+_Bei einfachen Datentypen enthält die Variable direkt den gespeicherten Wert (z.B. x = 5). Bei komplexeren Datentypen ist die Variable nur ein Pointer der auf den Ort in der Memory zeigt wo die Variable gespeichert ist (z.B. Listen, Dictionary)._
 
 
 
