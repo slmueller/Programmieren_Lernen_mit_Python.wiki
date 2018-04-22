@@ -30,34 +30,12 @@ Speichere die Sonnenuntergangs- und Sonnenaufgangszeiten für jeden Monat in 2 s
 
 
 ### Projekt 3: Wecker
-•	Der User kann eingeben wieviele Minuten er schlafen will. Ist die Zeit abgelaufen läutet der Wecker fünf mal.
-•	Vorwissen: if-conditions, loops, Bibliotheken
-•	Beispielcode: abgeändert von https://code.activestate.com/recipes/579117-simple-command-line-alarm-clock-in-python/
-•	Tested: works with PythonAnywhere.com
+Programmiere einen Wecker. Der User kann eingeben wieviele Minuten er schlafen will. Ist die Zeit abgelaufen läutet der Wecker fünfmal.
 
-#inspired by: Vasudev Ram - http://www.dancingbison.com
-from time import sleep
+Tipp 1:
+Benutze den Befehl `print(chr(7))` um den Alarm zu läuten. `chr(7)` ist das Zeichen für den Alarm und der Befehl `print` aktiviert (= läutet) es.
 
-print("This is an alarm clock. Use Ctrl + C to abort it.")
-userEntry = input("How many minutes do you want to sleep? E.g. 10 \n>")
+Tipp 2: 
+Um das System eine gewisse Zeit warten zu lassen benutze den Befehl `sleep(sekunden)`, z.B. `sleep(1)` um 1 Sekunde zu warten.
 
-minutes = int(userEntry)
-
-#Unit: Plural or singular?
-if minutes == 1:
-    unit = " minute"
-else:
-    unit = " minutes"
-
-#Convert to seconds
-seconds = minutes * 60
-
-if minutes > 0:
-    print("Sleeping for " + str(minutes) + unit)
-    sleep(seconds)  #makes the system wait for x seconds
-print("Wake up")
-for i in range(5):
-    print(chr(7))   #prints the bell character --> rings 5 times
-    sleep(1)
-
-# EOF
+[Link zum Beispiel-Code](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Projekt3_Wecker.py), Quelle: http://www.dancingbison.com, https://code.activestate.com/recipes/579117-simple-command-line-alarm-clock-in-python
