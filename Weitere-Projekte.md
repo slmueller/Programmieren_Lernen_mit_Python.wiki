@@ -21,7 +21,7 @@ Wenn Du möchtest kannst Du das Programm so abändern, dass es den User fragt wi
 Source: [usingpython.com](usingpython.com)
 
 Beispielcode: http://usingpython.com/dl/isItDark.py 
-
+<br><br><br>
 
 
 ### Projekt 3: Wecker
