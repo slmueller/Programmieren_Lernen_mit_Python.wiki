@@ -34,6 +34,7 @@ Programmiere einen Wecker. Der User kann eingeben wieviele Minuten er schlafen w
 **Tipp 1:**
 Benutze den Befehl `print(chr(7))` um den Alarm zu läuten. `chr(7)` ist das Zeichen für den Alarm und der Befehl `print` aktiviert (= läutet) es.
 
+
 **Tipp 2: **
 Um das System eine gewisse Zeit warten zu lassen benutze den Befehl `sleep(sekunden)`, z.B. `sleep(1)` um 1 Sekunde zu warten.
 
