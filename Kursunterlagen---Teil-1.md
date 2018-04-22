@@ -14,6 +14,7 @@ d) Öffne eine Konsole indem Du auf “Bash Console here” klickst.
  
 
 Das startet eine Konsole mit Python Version 3.6.
+![Kurs_Teil1_Bild5](C:\Users\Susanne\Documents\GeekGirlsCarrots\Informatiktage_June2018\PythonKurs\Kurs_Teil1_Bild5.png)
 
  
 
