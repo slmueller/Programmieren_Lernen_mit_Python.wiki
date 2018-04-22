@@ -16,10 +16,12 @@ Beispiel: <br>
 ### Projekt 2 – Ist es draussen dunkel?
 Das Programm nimmt die aktuelle Uhrzeit und berechnet ob es draussen gerade dunkel oder hell ist. Der User muss also nicht mal mehr die Vorhänge aufmachen. Ein ähnliches Projekt existiert tatsächlich im [Appstore](https://itunes.apple.com/gb/app/is-it-dark-outside/id336536208?mt=8).
 
+Wenn Du möchtest kannst Du das Programm so abändern, dass es den User fragt wie spät es ist.
+
 Source: [usingpython.com](usingpython.com)
-•	Beispielcode: http://usingpython.com/dl/isItDark.py
-•	Wenn Du möchtest kannst Du das Programm so abändern, dass es den User fragt wie spät es ist.
-•	Tested: works with PythonAnywhere.com
+
+Beispielcode: http://usingpython.com/dl/isItDark.py 
+
 
 
 ### Projekt 3: Wecker
