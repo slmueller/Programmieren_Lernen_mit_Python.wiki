@@ -19,7 +19,7 @@ d) Öffne eine Konsole indem Du auf “Bash Console here” klickst.
 Das startet eine Konsole mit Python Version 3.6.
 <br>
 **BILD 5**
-
+<br><br>
 
 ## 2. Der erste Befehl:
 Tippe print(“Hello, world”) in die Konsole hinter dem Prompt (>>>). Drück die Enter-Taste.
@@ -33,7 +33,7 @@ Wir haben sie mit `“Hello, world”` gefüttert, daher wird der Satz in der Ko
 
 Die Konsole funktioniert immer gleich: 
 Man tippt hinter dem Prompt (`>>>`) etwas ein und das Resultat erscheint darunter. Sobald ein neuer Prompt erscheint kann man einen neuen Befehl eingeben.
-
+<br><br>
 
 ## 3. Python als Taschenrechner:
 Python kann auch rechnen. Tippe die folgenden Berechnungen ein und sieh was passiert.
