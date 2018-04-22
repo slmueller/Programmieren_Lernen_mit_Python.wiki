@@ -21,4 +21,4 @@ Den Code für die erste Kurshälfte findest Du im File [PythonCode_Pt1.py](https
 <br><br>
 
 ## Nach dem Kurs:
-Unter [Weitere Projekte](https://github.com/slmueller/Programmieren_Lernen_mit_Python/wiki/Weitere-Projekte) findest Du Vorschläge und Code für zwei weitere Programme die Du mittels dem im Kurs Gelernten erstellen kannst.
+Unter [Weitere Projekte](https://github.com/slmueller/Programmieren_Lernen_mit_Python/wiki/Weitere-Projekte) findest Du Vorschläge für zwei weitere Programme die Du mittels dem im Kurs Gelernten erstellen kannst.
