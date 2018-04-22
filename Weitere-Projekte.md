@@ -26,16 +26,15 @@ Speichere die Sonnenuntergangs- und Sonnenaufgangszeiten für jeden Monat in 2 s
 
 [Link zum Beispielcode](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Projekt2_IstEsDraussenDunkel.py), Quelle: [usingpython.com](usingpython.com)
 
-<br><br><br>
-
+<br><br>
 
 ### Projekt 3: Wecker
 Programmiere einen Wecker. Der User kann eingeben wieviele Minuten er schlafen will. Ist die Zeit abgelaufen läutet der Wecker fünfmal.
 
-Tipp 1:
+**Tipp 1:**
 Benutze den Befehl `print(chr(7))` um den Alarm zu läuten. `chr(7)` ist das Zeichen für den Alarm und der Befehl `print` aktiviert (= läutet) es.
 
-Tipp 2: 
+**Tipp 2: **
 Um das System eine gewisse Zeit warten zu lassen benutze den Befehl `sleep(sekunden)`, z.B. `sleep(1)` um 1 Sekunde zu warten.
 
 [Link zum Beispiel-Code](https://github.com/slmueller/Programmieren_Lernen_mit_Python/blob/master/Projekt3_Wecker.py), Quelle: http://www.dancingbison.com, https://code.activestate.com/recipes/579117-simple-command-line-alarm-clock-in-python
