@@ -127,15 +127,14 @@ _Bei einfachen Datentypen enthält die Variable direkt den gespeicherten Wert (z
 
 Python hat mehrere built-in Datentypen.
 
-Datentyp	Beispiel	Kommentar
-int
-long	schuhgrösse = 38
-erdbevölkerung = 7000000000	long kann mehr Ziffern enthalten als int
-float	pi = 3.14159	Zahl mit Kommastellen
-string	“Das ist ein String.”	Text
-bool	ich_mag_schokolade = true
-ich_mag_rosenkohl = false	Wahr/falsch
-None	meineGiraffe = None	Nullwert, leere Variable
+| Datentyp | Beispiel |	Kommentar |
+|----------|----------|-----------|
+| int | schuhgrösse = 38 | 
+| long	| erdbevölkerung = 7000000000 |	long kann mehr Ziffern enthalten als int |
+| float | pi = 3.14159 | Zahl mit Kommastellen |
+| string | “Das ist ein String.” | Text |
+| bool | ich_mag_schokolade = true, ich_mag_rosenkohl = false | Wahr/falsch |
+| None | meineGiraffe = None | Nullwert, leere Variable |
 
 Man kann verschiedene Datentypen ineinander umwandeln:
 
