@@ -8,6 +8,7 @@ Mittels `import` kannst Du Bilbiotheken in Deinem Code nutzen. Eine Bibliothek e
 Beispiel: <br>
 `import datetime    #importiere die Bibliothek datetime`<br>
 `import time from sleep    #importiere die Funktion time aus der Bibliothek sleep`
+<br><br><br>
 
 
 ### Projekt 2 – Ist es draussen dunkel?
