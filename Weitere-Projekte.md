@@ -19,7 +19,7 @@ Erstelle ein Programm das die aktuelle Uhrzeit nimmt und berechnet ob es drausse
 Wenn Du möchtest kannst Du das Programm so abändern, dass es den User fragt wie spät es ist.
 
 **Tipp 1:**
-Importiere die Bibliothek time. Die jetztige Uhrzeit kriegst Du durch den Befehl **zeit_jetzt = time.localtime()**. Den Monat und die Stunde kriegst Du durch **zeit_jetzt.tm_mon** und **zeit_jetzt.tm_hour**. 
+Importiere die Bibliothek time. Die jetztige Uhrzeit kriegst Du durch den Befehl `zeit_jetzt = time.localtime()`. Den Monat und die Stunde kriegst Du durch `zeit_jetzt.tm_mon` und `zeit_jetzt.tm_hour`. 
 
 **Tipp 2:** 
 Speichere die Sonnenuntergangs- und Sonnenaufgangszeiten für jeden Monat in 2 separaten Dictionnaires.
