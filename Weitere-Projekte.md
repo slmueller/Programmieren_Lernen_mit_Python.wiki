@@ -21,6 +21,15 @@ Wenn Du möchtest kannst Du das Programm so abändern, dass es den User fragt wi
 Source: [usingpython.com](usingpython.com)
 
 Beispielcode: http://usingpython.com/dl/isItDark.py 
+
+#Variable enthält die jetztige Zeit
+zeit_jetzt = time.localtime()
+
+#Brauche die "dunkel" und "hell" Dictionnaires.
+#Es ist dunkel wenn die Stunde später oder gleich ist wie die Sonnenunterganszeit
+#oder früher als Sonnenaufgangszeit.
+if zeit_jetzt.tm_hour >=dunkel[zeit_jetzt.tm_mon] or zeit_jetzt.tm_hour < hell[zeit_jetzt.tm_mon]:
+
 <br><br><br>
 
 
