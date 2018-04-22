@@ -9,10 +9,10 @@ Mittels `import` kannst Du Bilbiotheken in Deinem Code nutzen. Eine Bibliothek e
 <br><br>
 Beispiel: <br>
 ```python
-import datetime    #importiere die Bibliothek datetime`<br>
+import datetime           #importiere die Bibliothek datetime`<br>
 import time from sleep    #importiere die Funktion time aus der Bibliothek sleep`
 ```
-<br><br><br>
+<br>
 
 
 ### Projekt 2 – Ist es draussen dunkel?
